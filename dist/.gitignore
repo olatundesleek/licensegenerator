@@ -1,0 +1,15 @@
+# Node / dev
+node_modules/
+*.log
+*.tmp
+.DS_Store
+.env
+.vscode/
+.idea/
+coverage/
+
+# Secret files
+*.pem
+*.key
+*.bak
+*.swp
